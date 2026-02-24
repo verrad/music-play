@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+#container-music {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100vh;
+}

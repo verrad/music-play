@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Music Play</title>
+  </head>
+  <body>
+    <section id="container-music">
+      <div>
+        <img src="" alt="" />
+        <h2>Title</h2>
+        <audio id="audio" src="songs/pinkpantheress-tonight.mp3"></audio>
+        <div class="time">
+          <span id="current">0:00</span>
+          <input type="range" id="progress" value="0" min="0" max="100" />
+          <span id="duration">0:00</span>
+        </div>
+      </div>
+      <div id="button">
+        <button><i class="fa-solid fa-angles-left"></i></button>
+        <button id="play"><i class="fa-solid fa-play"></i></button>
+        <button><i class="fa-solid fa-angles-right"></i></button>
+      </div>
+    </section>
+    <aside>
+      <div>
+        <h3>Your Playlist</h3>
+        <div id="fillmusic"></div>
+      </div>
+    </aside>
+
+    <script src="index.js"></script>
+  </body>
+</html>
